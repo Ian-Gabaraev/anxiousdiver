@@ -1,6 +1,6 @@
 import type { ImgHTMLAttributes } from 'react';
 
-const CREDIT_RE = /(Photo\s+by\s+[^.]+?)\.?\s*$/i;
+const CREDIT_RE = /((?:Photo\s+(?:supplied\s+)?by|Illustration\s+by)\s+[^.]+?)\.?\s*$/i;
 
 export function extractCredit(alt: string | undefined): { alt: string; credit: string } {
   const raw = (alt ?? '').trim();

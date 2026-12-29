@@ -53,7 +53,8 @@ author: "Ian Gabaraev"
 ```yaml
 ---
 title: "Letting Go of the Wall"          # <60 chars ideal, becomes <title> + OG title
-date: "2026-08-14"                        # ISO YYYY-MM-DD, drives sort + sitemap
+date: "2026-08-14"                        # Actual publish date; drives feed, sitemap and schema
+archiveDate: "2026-08-01"                 # Optional editorial archive position only, never backdate date
 topic: "stories"                          # anxiety | tech | gear | stories
 excerpt: "1–2 sentences. Also used as meta description."   # 140–160 chars ideal
 cover: "/posts/letting-go-of-the-wall.jpg" # 1200×630, used for OG + Twitter card
@@ -71,7 +72,8 @@ author: "Ian Gabaraev"
 | Field | Why it matters | Rule |
 |-------|----------------|------|
 | `title` | `<title>` tag, OG title, Twitter card, JSON-LD headline | ≤ 60 chars. Front-load the keyword. No clickbait, no colons-for-the-sake-of-it. |
-| `date` | Sort order, sitemap `lastmod`, JSON-LD `datePublished` | Real publish date. Don't backdate to game rankings. |
+| `date` | Actual publication order, sitemap `lastmod`, JSON-LD `datePublished` | Real publish date. Don't backdate to game rankings. |
+| `archiveDate` | Optional placement in writing/topic archive | Editorial date, shown with an archive label. Does not change publication metadata or RSS. |
 | `topic` | Category page, JSON-LD `articleSection`, chip color | Must be one of the four. Anything else breaks the build. |
 | `excerpt` | Meta description, OG description, home-grid card | 140–160 chars. Include the keyword naturally. Write it like a first sentence, not a summary. |
 | `cover` | OG image (Facebook, LinkedIn, Slack previews, Twitter card) | See §3. |

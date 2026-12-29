@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { PostCard } from '@/components/PostCard';
-import { getAllPosts } from '@/lib/posts';
+import { getArchivePosts } from '@/lib/posts';
 
 export const metadata: Metadata = {
   title: 'Writing',
@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function PostsIndexPage() {
-  const posts = getAllPosts();
+  const posts = getArchivePosts();
   return (
     <section className="mx-auto max-w-6xl px-5 sm:px-8 py-20 md:py-24">
       <header className="mb-12">
@@ -18,7 +18,7 @@ export default function PostsIndexPage() {
           Everything I've written so far.
         </h1>
         <p className="mt-4 max-w-2xl text-[color:var(--muted)]">
-          Chronological, newest first. Filter by topic in the header.
+          Archive order, newest first. Filter by topic in the header.
         </p>
       </header>
 
@@ -26,7 +26,7 @@ export default function PostsIndexPage() {
         <p className="text-[color:var(--muted)]">No posts yet. The first one is being written.</p>
       ) : (
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {posts.map((p) => <PostCard key={p.slug} post={p} />)}
+          {posts.map((p) => <PostCard key={p.slug} post={p} archive />)}
         </div>
       )}
     </section>

@@ -14,7 +14,8 @@ export const TOPICS: Record<Topic, { label: string; description: string }> = {
 
 export interface PostFrontmatter {
   title: string;
-  date: string;          // ISO YYYY-MM-DD
+  date: string;          // Actual publication date, ISO YYYY-MM-DD
+  archiveDate?: string;  // Optional editorial archive position, not a publication date
   excerpt: string;
   topic: Topic;
   cover?: string;
@@ -55,6 +56,11 @@ export function getAllPosts(): Post[] {
   return posts.sort((a, b) => (a.date < b.date ? 1 : -1));
 }
 
+// Keep actual publication order for feeds and the Recent section.
+export function getArchivePosts(): Post[] {
+  return getAllPosts().sort((a, b) => (b.archiveDate ?? b.date).localeCompare(a.archiveDate ?? a.date));
+}
+
 export function getPostSlugs(): string[] {
   return getAllPosts().map((p) => p.slug);
 }
@@ -72,6 +78,6 @@ export function getFeaturedPosts(limit = 3): Post[] {
 }
 
 export function getPostsByTopic(topic: Topic): Post[] {
-  return getAllPosts().filter((p) => p.topic === topic);
+  return getArchivePosts().filter((p) => p.topic === topic);
 }
 

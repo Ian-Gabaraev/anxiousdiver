@@ -2,9 +2,10 @@ import Link from 'next/link';
 import type { Post } from '@/lib/posts';
 import { TOPICS } from '@/lib/posts';
 
-export function PostCard({ post, variant = 'default' }: { post: Post; variant?: 'default' | 'featured' | 'compact' }) {
+export function PostCard({ post, variant = 'default', archive = false }: { post: Post; archive?: boolean; variant?: 'default' | 'featured' | 'compact' }) {
   const href = `/posts/${post.slug}/`;
-  const date = new Date(post.date);
+  const archiveDate = archive ? post.archiveDate : undefined;
+  const date = new Date(archiveDate ?? post.date);
   const dateLabel = date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
 
   if (variant === 'featured') {
@@ -19,7 +20,11 @@ export function PostCard({ post, variant = 'default' }: { post: Post; variant?: 
         <div className="relative">
           <div className="flex items-center gap-3">
             <span className="chip" data-topic={post.topic}>★ Pinned · {TOPICS[post.topic].label}</span>
-            <time className="text-xs text-[color:var(--muted)] font-mono">{dateLabel}</time>
+            {archiveDate ? (
+              <span className="text-xs text-[color:var(--muted)] font-mono" title={`Published ${post.date}`}>{dateLabel} · archive</span>
+            ) : (
+              <time dateTime={post.date} className="text-xs text-[color:var(--muted)] font-mono">{dateLabel}</time>
+            )}
             <span className="text-xs text-[color:var(--muted)]">· {post.readingMinutes} min</span>
           </div>
           <h2 className="mt-5 font-display text-3xl md:text-4xl font-semibold tracking-tight leading-tight">
@@ -44,7 +49,11 @@ export function PostCard({ post, variant = 'default' }: { post: Post; variant?: 
     >
       <div className="flex items-center gap-3">
         <span className="chip" data-topic={post.topic}>{TOPICS[post.topic].label}</span>
-        <time className="text-xs text-[color:var(--muted)] font-mono">{dateLabel}</time>
+        {archiveDate ? (
+              <span className="text-xs text-[color:var(--muted)] font-mono" title={`Published ${post.date}`}>{dateLabel} · archive</span>
+            ) : (
+              <time dateTime={post.date} className="text-xs text-[color:var(--muted)] font-mono">{dateLabel}</time>
+            )}
       </div>
       <h3 className="mt-4 font-display text-xl font-semibold leading-snug group-hover:text-[color:var(--accent)] transition-colors">
         {post.title}

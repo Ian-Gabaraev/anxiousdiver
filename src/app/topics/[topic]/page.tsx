@@ -38,7 +38,7 @@ export default async function TopicPage({ params }: { params: Promise<Params> })
         <p className="text-[color:var(--muted)]">No posts here yet. Coming soon.</p>
       ) : (
         <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {posts.map((p) => <PostCard key={p.slug} post={p} />)}
+          {posts.map((p) => <PostCard key={p.slug} post={p} archive />)}
         </div>
       )}
     </section>
