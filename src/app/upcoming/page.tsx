@@ -45,6 +45,18 @@ const UPCOMING: UpcomingPost[] = [
       'It is tempting to put every racing heart or struggle for breath down to nerves. A look at what diving medicine says about these symptoms and why they deserve attention.',
   },
   {
+    title: 'Panic Attacks Underwater: What Diving Accident Reports Reveal',
+    topic: 'anxiety',
+    pitch:
+      'Following the chain of events in documented diving incidents, from the first problem to the loss of control. What the records tell us about panic, and what they cannot tell us.',
+  },
+  {
+    title: 'Why Mask Clearing Feels So Frightening to Some Scuba Divers',
+    topic: 'anxiety',
+    pitch:
+      'Water in the mask is a routine training exercise, yet it can be deeply unsettling. A closer look at the fear, the evidence, and the role of patient, supervised pool practice.',
+  },
+  {
     title: 'The Breath That Fixes Everything (Until It Does Not)',
     topic: 'anxiety',
     pitch:
