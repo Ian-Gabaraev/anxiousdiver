@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Upcoming articles — Anxious Diver',
     description:
-      'What is next on the writing bench: 10 articles on fear, breath, narcosis, gear, and the mental side of technical diving.',
+      'What is next on the writing bench: essays on fear, breath, narcosis, gear, and the mental side of technical diving.',
     url: `${site.url}/upcoming/`,
     type: 'website',
   },
@@ -24,8 +24,26 @@ interface UpcomingPost {
 }
 
 // Edit this list as ideas move to drafts or get published.
-// Keep it 8–12 items. Order = priority.
+// Keep the queue focused. Order = priority.
 const UPCOMING: UpcomingPost[] = [
+  {
+    title: 'How I Overcame My Diving Anxiety',
+    topic: 'anxiety',
+    pitch:
+      'A lot of time in the pool, getting to know my own gear, and diving with people I trusted. How those things quietly changed the way I felt underwater.',
+  },
+  {
+    title: 'What Makes a Good Dive Buddy for an Anxious Diver?',
+    topic: 'anxiety',
+    pitch:
+      'The difference a trusted buddy can make before the descent, when something goes wrong, and when one of you needs to call the dive. What to discuss before getting in the water.',
+  },
+  {
+    title: 'Breathlessness Underwater: Anxiety or Something Else?',
+    topic: 'anxiety',
+    pitch:
+      'It is tempting to put every racing heart or struggle for breath down to nerves. A look at what diving medicine says about these symptoms and why they deserve attention.',
+  },
   {
     title: 'The Breath That Fixes Everything (Until It Does Not)',
     topic: 'anxiety',
