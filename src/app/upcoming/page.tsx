@@ -51,6 +51,12 @@ const UPCOMING: UpcomingPost[] = [
       'Following the chain of events in documented diving incidents, from the first problem to the loss of control. What the records tell us about panic, and what they cannot tell us.',
   },
   {
+    title: 'Scuba Diving with ADHD: Attention, Impulsivity and Safety',
+    topic: 'anxiety',
+    pitch:
+      'What diving medicine tells us about ADHD, attention, impulsivity and task loading underwater. A look at medication, fitness to dive, training and buddy communication.',
+  },
+  {
     title: 'Why Mask Clearing Feels So Frightening to Some Scuba Divers',
     topic: 'anxiety',
     pitch:
