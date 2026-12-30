@@ -69,7 +69,7 @@ export default function HomePage() {
       {/* Topics */}
       <section className="mx-auto max-w-6xl px-5 sm:px-8 pb-24">
         <h2 className="font-display text-2xl md:text-3xl font-semibold tracking-tight mb-6">Topics</h2>
-        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
           {(Object.keys(TOPICS) as Topic[]).map((t) => (
             <Link
               key={t}

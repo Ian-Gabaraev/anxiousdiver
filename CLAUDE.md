@@ -43,7 +43,7 @@ Alternates (interchangeable, keep the same length/cadence):
 - Accent color is sacred. Don't introduce a third bright color casually.
 - All motion must respect `prefers-reduced-motion`.
 - Hero always shows a "depth scale" strip (0/18/40/60 m). It's a brand element.
-- Topic chips use `data-topic="anxiety|tech|gear|stories"` for color.
+- Topic chips use `data-topic="anxiety|medicine|tech|gear|stories"` for color.
 
 ## SEO — first-class concern
 
@@ -74,7 +74,7 @@ Do NOT silently "fix" voice. Flag first, let him decide.
    ---
    title: "..."
    date: "YYYY-MM-DD"   # ISO; used for sort + sitemap
-   topic: "anxiety" | "tech" | "gear" | "stories"
+   topic: "anxiety" | "medicine" | "tech" | "gear" | "stories"
    excerpt: "1–2 sentence summary (shown in cards + meta description)"
    cover: "/posts/<slug>.jpg"   # optional, 1200×630 ideal
    featured: true               # optional — boosts ranking on home grid

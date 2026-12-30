@@ -20,6 +20,7 @@ export function Footer() {
             <li><Link href="/posts/" className="ink-link">All writing</Link></li>
             <li><Link href="/upcoming/" className="ink-link">Upcoming</Link></li>
             <li><Link href="/topics/anxiety/" className="ink-link">Anxiety</Link></li>
+            <li><Link href="/topics/medicine/" className="ink-link">Diving Medicine</Link></li>
             <li><Link href="/topics/tech/" className="ink-link">Tech diving</Link></li>
             <li><Link href="/topics/gear/" className="ink-link">Gear</Link></li>
             <li><Link href="/topics/stories/" className="ink-link">Stories</Link></li>

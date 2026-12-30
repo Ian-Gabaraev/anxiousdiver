@@ -13,9 +13,10 @@ export function Header() {
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-7 text-sm">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-sm whitespace-nowrap">
           <Link href="/posts/" className="ink-link opacity-80 hover:opacity-100">Writing</Link>
           <Link href="/topics/anxiety/" className="ink-link opacity-80 hover:opacity-100">Anxiety</Link>
+          <Link href="/topics/medicine/" className="ink-link opacity-80 hover:opacity-100">Medicine</Link>
           <Link href="/topics/tech/" className="ink-link opacity-80 hover:opacity-100">Tech</Link>
           <Link href="/topics/gear/" className="ink-link opacity-80 hover:opacity-100">Gear</Link>
           <Link href="/upcoming/" className="ink-link opacity-80 hover:opacity-100">Upcoming</Link>
@@ -66,6 +67,17 @@ export function Header() {
           <ThemeToggle />
         </div>
       </div>
+      <nav aria-label="Topics and writing" className="lg:hidden border-t border-[var(--line)] overflow-x-auto">
+        <div className="flex items-center gap-5 px-5 sm:px-8 py-2.5 text-xs whitespace-nowrap">
+          <Link href="/posts/" className="ink-link opacity-80 hover:opacity-100">Writing</Link>
+          <Link href="/topics/anxiety/" className="ink-link opacity-80 hover:opacity-100">Anxiety</Link>
+          <Link href="/topics/medicine/" className="ink-link opacity-80 hover:opacity-100">Medicine</Link>
+          <Link href="/topics/tech/" className="ink-link opacity-80 hover:opacity-100">Tech</Link>
+          <Link href="/topics/gear/" className="ink-link opacity-80 hover:opacity-100">Gear</Link>
+          <Link href="/upcoming/" className="ink-link opacity-80 hover:opacity-100">Upcoming</Link>
+          <Link href="/about/" className="ink-link opacity-80 hover:opacity-100">About</Link>
+        </div>
+      </nav>
     </header>
   );
 }

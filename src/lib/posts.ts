@@ -3,10 +3,11 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import readingTime from 'reading-time';
 
-export type Topic = 'anxiety' | 'tech' | 'gear' | 'stories';
+export type Topic = 'anxiety' | 'medicine' | 'tech' | 'gear' | 'stories';
 
 export const TOPICS: Record<Topic, { label: string; description: string }> = {
   anxiety:  { label: 'Anxiety',     description: 'Honest writing about fear, panic, and the mental side of diving.' },
+  medicine: { label: 'Diving Medicine', description: 'Research, diving physiology, medications, and fitness to dive, grounded in medical sources.' },
   tech:     { label: 'Tech Diving', description: 'Decompression, gas planning, and the technical end of the sport.' },
   gear:     { label: 'Gear',        description: 'What I actually use, what broke, what I would buy again.' },
   stories:  { label: 'Stories',     description: 'Dive logs and field notes from the water.' },

@@ -6,12 +6,12 @@ import { TOPICS, type Topic, getAllPosts } from '@/lib/posts';
 export const metadata: Metadata = {
   title: 'Upcoming articles',
   description:
-    'The next essays and field notes on the anxiousdiver.com pipeline — anxiety, technical diving, gear, and stories from the water.',
+    'The next essays and field notes on the anxiousdiver.com pipeline — anxiety, diving medicine, technical diving, gear, and stories from the water.',
   alternates: { canonical: '/upcoming/' },
   openGraph: {
     title: 'Upcoming articles — Anxious Diver',
     description:
-      'What is next on the writing bench: essays on fear, breath, narcosis, gear, and the mental side of technical diving.',
+      'What is next on the writing bench: essays on fear, breath, diving medicine, narcosis, gear, and the mental side of technical diving.',
     url: `${site.url}/upcoming/`,
     type: 'website',
   },
@@ -40,7 +40,7 @@ const UPCOMING: UpcomingPost[] = [
   },
   {
     title: 'Breathlessness Underwater: Anxiety or Something Else?',
-    topic: 'anxiety',
+    topic: 'medicine',
     pitch:
       'It is tempting to put every racing heart or struggle for breath down to nerves. A look at what diving medicine says about these symptoms and why they deserve attention.',
   },
@@ -52,7 +52,7 @@ const UPCOMING: UpcomingPost[] = [
   },
   {
     title: 'Scuba Diving with ADHD: Attention, Impulsivity and Safety',
-    topic: 'anxiety',
+    topic: 'medicine',
     pitch:
       'What diving medicine tells us about ADHD, attention, impulsivity and task loading underwater. A look at medication, fitness to dive, training and buddy communication.',
   },
@@ -94,7 +94,7 @@ const UPCOMING: UpcomingPost[] = [
   },
   {
     title: 'Post-Dive Shakes: Adrenaline, Cold, or Something Else?',
-    topic: 'anxiety',
+    topic: 'medicine',
     pitch:
       'Nobody talks about the twenty minutes after you climb back on the boat. What is happening in your body, why it lasts, and when it is worth flagging to a doctor.',
   },
