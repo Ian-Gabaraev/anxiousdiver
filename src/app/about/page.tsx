@@ -5,7 +5,7 @@ import { JsonLd } from '@/components/JsonLd';
 
 export const metadata: Metadata = {
   title: 'About',
-  description: `About ${site.author.name}, the anxious technical diver behind ${site.name}.`,
+  description: `About ${site.author.name}, the technical diver and software engineer behind ${site.name}.`,
   alternates: { canonical: '/about/' },
 };
 
@@ -17,25 +17,25 @@ export default function AboutPage() {
         Ian Gabaraev.
       </h1>
       <p className="mt-6 text-lg text-[color:var(--muted)]">
-        Technical diver. Software person. Someone who genuinely loves the ocean and
-        is genuinely, regularly, scared of it.
+        Technical diver. Lead full-stack engineer. I write about scuba diving and the
+        experience of overcoming diving anxiety.
       </p>
 
       <div className="prose prose-lg dark:prose-invert mt-10">
         <p>
-          I started diving like most people do — warm water, a kind instructor, a
-          camera. I kept going because something about being suspended in blue felt
-          like the closest thing to silence I had ever found.
+          I started diving at the Dubai Mall Aquarium. Mask clearing was one of the
+          first skills I found intimidating. With a patient instructor and repeated
+          practice, I became comfortable with it.
         </p>
         <p>
-          Then I went deeper. Tech training, twin sets, deco bottles, planning gas
-          for runtimes longer than my attention span. And somewhere in there the
-          anxiety arrived — quietly at first, then with a kind of confidence.
+          I went on to technical diving. Pool sessions, diving with trusted partners,
+          learning my gear and developing confidence in my skills helped me overcome
+          my earlier diving anxiety.
         </p>
         <p>
-          This blog is a place to write honestly about that: the panic, the recovery,
-          the boring drills that actually work, the gear that helps, and the dives
-          that change how you think.
+          This blog is where I share what I have learned about diving: training,
+          equipment, diving medicine, and the psychological challenges divers
+          sometimes face.
         </p>
         <p>
           Day job: I am a lead full-stack engineer. React on the front, Python on the
