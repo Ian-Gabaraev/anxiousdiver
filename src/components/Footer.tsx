@@ -29,8 +29,10 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-xs uppercase tracking-[0.18em] text-[color:var(--muted)]">Elsewhere</p>
+          <p className="text-xs uppercase tracking-[0.18em] text-[color:var(--muted)]">Get in touch</p>
           <ul className="mt-3 space-y-2 text-sm">
+            <li><a href={`mailto:${site.author.email}`} className="ink-link">{site.author.email}</a></li>
+            <li><Link href="/about/#interview" className="ink-link">Request an interview →</Link></li>
             <li><a href={site.author.instagram} className="ink-link" rel="me noopener" target="_blank">Instagram — @iangabaraev</a></li>
             <li><a href={site.author.pexels} className="ink-link" rel="me noopener" target="_blank">Pexels — photography</a></li>
             <li><a href={site.author.website} className="ink-link" rel="me noopener" target="_blank">iangabaraev.com</a></li>

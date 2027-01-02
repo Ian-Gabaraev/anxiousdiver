@@ -15,6 +15,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const t = TOPICS[topic as Topic];
   return {
     title: t.label,
+    robots: { index: getPostsByTopic(topic as Topic).length > 0, follow: true },
     description: t.description,
     alternates: { canonical: `/topics/${topic}/` },
   };

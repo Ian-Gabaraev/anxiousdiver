@@ -70,7 +70,31 @@ Read it before publishing.
 5. After it's live, go to the Pages project → **Custom domains** → add
    `anxiousdiver.com` and `www.anxiousdiver.com`. Cloudflare will wire DNS
    automatically since the domain is already on Cloudflare. Add a redirect
-   rule so `www` → apex (or vice versa — pick one canonical host).
+   rule for the canonical host as described below.
+
+### Canonical host and indexing
+
+The static export links to `https://anxiousdiver.com`. To consolidate host and
+scheme variants, review any existing zone redirects first. In Cloudflare
+**Rules → Redirect Rules**, create a Single Redirect with this custom filter:
+
+```text
+(http.host eq "www.anxiousdiver.com") or (http.host eq "anxiousdiver.com" and not ssl)
+```
+
+Use a dynamic destination of `concat("https://anxiousdiver.com", http.request.uri.path)`,
+status **301** and **Preserve query string** enabled. Both hosts must be proxied.
+This rule is configured separately from the build. It leaves HTTPS apex requests
+and other subdomains alone.
+
+Check both schemes on www and HTTP on the apex using `/posts/?ref=test`.
+Each should redirect once to `https://anxiousdiver.com/posts/?ref=test`, which
+should return 200 directly. Confirm a deleted post still ends in 404. Disable
+the new rule if you encounter a loop or lose a path or query parameter.
+
+Empty topics stay available to readers with `noindex, follow`. Publishing the
+first article in a topic automatically restores indexing eligibility and its
+sitemap entry on the next build.
 
 ### CLI deploys (optional)
 

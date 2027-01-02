@@ -72,7 +72,8 @@ author: "Ian Gabaraev"
 | Field | Why it matters | Rule |
 |-------|----------------|------|
 | `title` | `<title>` tag, OG title, Twitter card, JSON-LD headline | ≤ 60 chars. Front-load the keyword. No clickbait, no colons-for-the-sake-of-it. |
-| `date` | Actual publication order, sitemap `lastmod`, JSON-LD `datePublished` | Real publish date. Don't backdate to game rankings. |
+| `date` | Publication order and JSON-LD `datePublished` | Keep the original publication date. |
+| `updated` | Optional revision date for sitemap `lastmod`, JSON-LD `dateModified` and Open Graph | Use quoted `"YYYY-MM-DD"` for substantive revisions only. Without it the sitemap and JSON-LD use the publication date. |
 | `archiveDate` | Optional placement in writing/topic archive | Editorial date, shown with an archive label. Does not change publication metadata or RSS. |
 | `topic` | Category page, JSON-LD `articleSection`, chip color | Must be one of the five. Anything else breaks the build. |
 | `excerpt` | Meta description, OG description, home-grid card | 140–160 chars. Include the keyword naturally. Write it like a first sentence, not a summary. |

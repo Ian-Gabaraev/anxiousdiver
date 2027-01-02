@@ -16,6 +16,7 @@ export const TOPICS: Record<Topic, { label: string; description: string }> = {
 export interface PostFrontmatter {
   title: string;
   date: string;          // Actual publication date, ISO YYYY-MM-DD
+  updated?: string;      // Last substantial revision, ISO YYYY-MM-DD
   archiveDate?: string;  // Optional editorial archive position, not a publication date
   excerpt: string;
   topic: Topic;
@@ -47,6 +48,13 @@ export function getAllPosts(): Post[] {
     const raw = fs.readFileSync(path.join(POSTS_DIR, file), 'utf8');
     const { data, content } = matter(raw);
     const fm = data as PostFrontmatter;
+    if (fm.updated !== undefined) {
+      const revised = new Date(fm.updated);
+      if (typeof fm.updated !== 'string' || !Number.isFinite(revised.getTime()) ||
+          revised.toISOString().slice(0, 10) !== fm.updated || fm.updated < fm.date) {
+        throw new Error(`${file}: updated must be a quoted YYYY-MM-DD on or after publication`);
+      }
+    }
     return {
       ...fm,
       slug,

@@ -8,6 +8,7 @@ export const site = {
     'A personal blog by Ian Gabaraev, a technical diver, about overcoming anxiety and fear underwater. Honest field notes on the mental side of scuba and tech diving.',
   author: {
     name: 'Ian Gabaraev',
+    email: 'ado-aft.60@icloud.com',
     url: 'https://iangabaraev.com',
     twitter: '',
     instagram: 'https://instagram.com/iangabaraev',

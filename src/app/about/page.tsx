@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { InterviewForm } from '@/components/InterviewForm';
 import Link from 'next/link';
 import { site } from '@/lib/site';
 import { JsonLd } from '@/components/JsonLd';
@@ -23,7 +24,7 @@ export default function AboutPage() {
 
       <div className="prose prose-lg dark:prose-invert mt-10">
         <p>
-          I started diving at the Dubai Mall Aquarium. Mask clearing was one of the
+          I started diving at the Dubai Mall Aquarium. <Link href="/posts/scuba-mask-clearing-anxiety/">Mask clearing</Link> was one of the
           first skills I found intimidating. With a patient instructor and repeated
           practice, I became comfortable with it.
         </p>
@@ -35,7 +36,7 @@ export default function AboutPage() {
         <p>
           This blog is where I share what I have learned about diving: training,
           equipment, diving medicine, and the psychological challenges divers
-          sometimes face.
+          sometimes face. I also wrote about <Link href="/posts/scuba-diving-anxiety-medication/">what DAN told me about diving while taking anxiety medication</Link>.
         </p>
         <p>
           Day job: I am a lead full-stack engineer. React on the front, Python on the
@@ -87,6 +88,8 @@ export default function AboutPage() {
           </Link>
         </div>
       </div>
+
+      <InterviewForm />
 
       <JsonLd
         data={{
